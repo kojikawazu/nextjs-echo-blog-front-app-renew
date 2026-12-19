@@ -61,6 +61,12 @@
   - vitest 4.1.11 → 4.1.12（`@vitest/mocker`）、vite 8.1.5 → 8.3.8（直接 devDependency として明示）
   - undici 7.30.0 → 7.30.2 / 8.11.2 → 8.13.1（`pnpm.overrides`）
 
+- [x] Dependabotアラート7件の対応（2026-12-19・#171）
+  - cross-spawn 7.0.6 → 7.1.2、protobufjs 7.6.5 → 7.6.6（`pnpm.overrides`）
+  - glob 10.5.0 → 14.0.9（`pnpm.overrides`。13 系は `minimatch@10` に依存し、別の脆弱性も残るため 14 系にした）
+  - minimatch 9.0.9 / 10.2.5 → 11.0.12（`typescript-eslint` 8.65.0 → 8.75.0 と glob の更新で経路ごと解消）
+  - `pnpm audit` にのみ出ていた semver も更新（6.3.1 → 6.3.2 / 7.8.5 → 7.8.6）
+
 - [x] バックエンドAPI露出対策（2026-03-19）
   - BFFプロキシ（Next.js Route Handlers）の導入
   - `NEXT_PUBLIC_BACKEND_API_URL` → `BACKEND_API_URL`（サーバーサイド専用に変更）
